@@ -1,0 +1,256 @@
+version: "v0.4"
+project:
+  name: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+  description: >-
+    Formal results on inversion extensions, counting permuting subgroup pairs,
+    parity recurrences and finite integer inequalities for the separation estimates.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.GR]
+  msc2020: [20D60, 20D30, 05A30]
+sources:
+  - title: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+    type: article
+    id: 10.5281/zenodo.25646228
+    location: https://doi.org/10.5281/zenodo.25646228
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Preprint v1. The formalization is partial.
+status:
+  scope: >-
+    Additional formalization for version v1. Concrete quotients, the three examples and occurrence in exponent-four groups.
+    The independent challenge contains statement placeholders.
+    See the claim index for hypotheses, auxiliary results and limitations.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        OpenAI Codex assisted extensively in mathematical arguments, writing,
+        proof development, code, tests and statement extraction. Lean 4.37.1
+        with Std is used throughout.
+  notes: Jin Xu directed and checked the work and participated in the Lean formalization.
+fidelity:
+  divergences: >-
+    Finite sums and conditional recurrence identities have the hypotheses
+    shown in their respective statements. The analytic passage to the
+    probability limits, classification details and experimental execution
+    history are outside this snapshot's verified scope.
+review:
+  status: agent-reviewed
+  notes: Internal review. No external peer review is claimed.
+alignment:
+  namespace: Dicyclic
+  statements:
+    - source: "Groups / Dicyclic.Inversion.Base.minus"
+      lean: Dicyclic.Inversion.Base.minus
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.label_eq_iff"
+      lean: Dicyclic.Inversion.Projection.label_eq_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.int_mem"
+      lean: Dicyclic.Inversion.Base.int_mem
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.join"
+      lean: Dicyclic.Inversion.Base.join
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.join_le_iff"
+      lean: Dicyclic.Inversion.Base.join_le_iff
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.prune"
+      lean: Dicyclic.Types.prune
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.masks_cover"
+      lean: Dicyclic.Types.masks_cover
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.positive"
+      lean: Dicyclic.Types.positive
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.Iso.order_eq"
+      lean: Dicyclic.Types.Iso.order_eq
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.order_strict"
+      lean: Dicyclic.Types.order_strict
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.rep_tag"
+      lean: Dicyclic.Types.rep_tag
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.order_tag"
+      lean: Dicyclic.Types.order_tag
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.index_tag"
+      lean: Dicyclic.Types.index_tag
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.below_iff"
+      lean: Dicyclic.Types.below_iff
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.index_divides"
+      lean: Dicyclic.Types.index_divides
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.homogeneous"
+      lean: Dicyclic.Types.homogeneous
+      module: Solution
+      status: proved
+    - source: "CyclicLimits / Dicyclic.CyclicLimits.cons_surj"
+      lean: Dicyclic.CyclicLimits.cons_surj
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.coords_type"
+      lean: Dicyclic.SpecialCases.coords_type
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.free_type"
+      lean: Dicyclic.SpecialCases.free_type
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.free_exp"
+      lean: Dicyclic.SpecialCases.free_exp
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.short_exp"
+      lean: Dicyclic.SpecialCases.short_exp
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.swap_zero"
+      lean: Dicyclic.SpecialCases.swap_zero
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.swap_swap"
+      lean: Dicyclic.SpecialCases.swap_swap
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.pivot"
+      lean: Dicyclic.SpecialCases.pivot
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.quotient_add"
+      lean: Dicyclic.SpecialCases.quotient_add
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.quotient_surj"
+      lean: Dicyclic.SpecialCases.quotient_surj
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.extensional"
+      lean: Dicyclic.SpecialCases.extensional
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.quotient_kernel"
+      lean: Dicyclic.SpecialCases.quotient_kernel
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.zero_sequence"
+      lean: Dicyclic.SpecialCases.zero_sequence
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.short_sequence"
+      lean: Dicyclic.SpecialCases.short_sequence
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.long_sequence"
+      lean: Dicyclic.SpecialCases.long_sequence
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.three_rows"
+      lean: Dicyclic.SpecialCases.three_rows
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.long_limit"
+      lean: Dicyclic.SpecialCases.long_limit
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.rows_separate"
+      lean: Dicyclic.SpecialCases.rows_separate
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.same_rank"
+      lean: Dicyclic.SpecialCases.same_rank
+      module: Solution
+      status: proved
+    - source: "SpecialCases / Dicyclic.SpecialCases.cyclic_rows"
+      lean: Dicyclic.SpecialCases.cyclic_rows
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.coords_exp"
+      lean: Dicyclic.MultiplicityCases.coords_exp
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.extract_inj"
+      lean: Dicyclic.MultiplicityCases.extract_inj
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.extract_surj"
+      lean: Dicyclic.MultiplicityCases.extract_surj
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.extract_zero"
+      lean: Dicyclic.MultiplicityCases.extract_zero
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.extract_plus"
+      lean: Dicyclic.MultiplicityCases.extract_plus
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.short_case"
+      lean: Dicyclic.MultiplicityCases.short_case
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.merge_zero"
+      lean: Dicyclic.MultiplicityCases.merge_zero
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.long_case"
+      lean: Dicyclic.MultiplicityCases.long_case
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.transfer"
+      lean: Dicyclic.MultiplicityCases.transfer
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.classification"
+      lean: Dicyclic.MultiplicityCases.classification
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.zero_type"
+      lean: Dicyclic.MultiplicityCases.zero_type
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.model_family"
+      lean: Dicyclic.MultiplicityCases.model_family
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.all_three"
+      lean: Dicyclic.MultiplicityCases.all_three
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.all_parities"
+      lean: Dicyclic.MultiplicityCases.all_parities
+      module: Solution
+      status: proved
+    - source: "MultiplicityCases / Dicyclic.MultiplicityCases.multiplicities"
+      lean: Dicyclic.MultiplicityCases.multiplicities
+      module: Solution
+      status: proved
